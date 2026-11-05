@@ -1,0 +1,14 @@
+body{
+    font-family: "Helvetica Neue",Arial,"Hiragino Kakyu Gothic ProN", "Hiragino Sans", Meiryo,sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding:0;
+    color:#333333;
+
+}
+
+#container{
+    max-width: 1000px;
+    margin:0 auto;
+    background:#ffffff;
+}

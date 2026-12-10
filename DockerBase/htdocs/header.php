@@ -10,9 +10,9 @@
     <nav class="global-nav" id="global-nav">
         <ul>
             <li><a href="index.php">ホーム</a></li>
-            <li><a href="works.html">制作作品</a></li>
-            <li><a href="achievements.html">実績紹介</a></li>
-            <li><a href="contact.html">連絡先</a></li>
+            <li><a href="works.php">制作作品</a></li>
+            <li><a href="achievements.php">実績紹介</a></li>
+            <li><a href="contact.php">連絡先</a></li>
         </ul>
     </nav>
 </header>
